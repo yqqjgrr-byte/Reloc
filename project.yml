@@ -40,9 +40,9 @@ targets:
     info:
       path: Reloc/Info.plist
       properties:
-        CFBundleDisplayName: Reloc
-        CFBundleShortVersionString: "1.0.7"
-        CFBundleVersion: "8"
+        CFBundleDisplayName: Reloc2
+        CFBundleShortVersionString: "1.0.8"
+        CFBundleVersion: "9"
         LSRequiresIPhoneOS: true
         LSSupportsOpeningDocumentsInPlace: false
         UIFileSharingEnabled: false
@@ -90,7 +90,7 @@ targets:
                 - application/gpx+xml
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.reloc.ios
+        PRODUCT_BUNDLE_IDENTIFIER: dev.reloc.ios2
         SWIFT_OBJC_BRIDGING_HEADER: Reloc/Core/ObjC/Reloc-Bridging-Header.h
         INFOPLIST_FILE: Reloc/Info.plist
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
