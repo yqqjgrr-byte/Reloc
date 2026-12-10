@@ -2741,7 +2741,7 @@ private final class LocationSearchCompleter: NSObject, ObservableObject, MKLocal
     private var fallbackSearch: MKLocalSearch?
     private var activeQuery = ""
     private var activeRegion = MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 37.334606, longitude: -122.009102),
+        center: CLLocationCoordinate2D(latitude: 32.8425, longitude: -117.2484),
         span: MKCoordinateSpan(latitudeDelta: 0.04, longitudeDelta: 0.04)
     )
     private var completerRespondedForActiveQuery = false
